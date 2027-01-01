@@ -62,9 +62,9 @@ $ cargo install --force mktoc
 
 ### Binary
 
-Binaries for Linux and MacOS can be downloaded from the [release page](https://github.com/KevinGimbel/mktoc/releases/latest).
+Download the archive for Linux, macOS or Windows from the [release page](https://github.com/KevinGimbel/mktoc/releases/latest).
 
-Windows Binaries are not yet build automatically, see [#7](https://github.com/KevinGimbel/mktoc/issues/7).
+On 64-bit Windows (x86-64), extract `mktoc-x86_64-pc-windows-msvc.zip` and run `.\mktoc.exe --help` in PowerShell from the extracted folder.
 
 ### Hermit
 
